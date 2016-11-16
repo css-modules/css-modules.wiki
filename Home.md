@@ -1,3 +1,5 @@
+The following is a work in progress, based on discussion on the discourse server: https://discord.gg/m2QBEZ5
+
 ## TODO
 
 * [ ] decide on the future of CSS modules, will it be supported? Does it need further development?
