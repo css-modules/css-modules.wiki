@@ -2,7 +2,7 @@
 
 * [ ] decide on the future of CSS modules, will it be supported? Does it need further development?
 * [ ] issue triage
-* [ ] assign some people to own any/all of the above
-* [ ] https://github.com/css-modules/css-modules/issues/147
+* [ ] spec: https://github.com/css-modules/css-modules/issues/147, is there a way to use composes to "override" previous classes?
 * [ ] docs: maybe this is something we can make clearer in the spec. A caveat emptor kind of thing and a recommendation that "composes works best when you compose single-purpose atoms rather than full classes"
 * [ ] docs: a list of postcss-plugins that are known to work well with css modules
+* [ ] assign some people to own any/all of the above
