@@ -1,4 +1,4 @@
-The following is a work in progress, based on discussion on the discourse server: https://discord.gg/m2QBEZ5
+The following is a work in progress, based on discussion on the Discord server: https://discord.gg/m2QBEZ5
 
 ## TODO
 
