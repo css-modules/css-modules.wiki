@@ -3,8 +3,11 @@ The following is a work in progress, based on discussion on the Discord server: 
 ## TODO
 
 * [ ] decide on the future of CSS modules, will it be supported? Does it need further development?
-* [ ] issue triage - @TheSisb
+* [ ] issue triage
+ - volunteers: @TheSisb, @joeybaker
 * [ ] spec: https://github.com/css-modules/css-modules/issues/147, is there a way to use composes to "override" previous classes?
-* [ ] docs: maybe this is something we can make clearer in the spec. A caveat emptor kind of thing and a recommendation that "composes works best when you compose single-purpose atoms rather than full classes" - @TheSisb
-* [ ] docs: a list of postcss-plugins that are known to work well with css modules - @TheSisb
+* [ ] docs: maybe this is something we can make clearer in the spec. A caveat emptor kind of thing and a recommendation that "composes works best when you compose single-purpose atoms rather than full classes"
+ - volunteers: @TheSisb
+* [ ] docs: a list of postcss-plugins that are known to work well with css modules
+  - volunteers: @TheSisb
 * [ ] assign some people to own any/all of the above
