@@ -10,4 +10,5 @@ The following is a work in progress, based on discussion on the Discord server: 
  - volunteers: @TheSisb
 * [ ] docs: a list of postcss-plugins that are known to work well with css modules
   - volunteers: @TheSisb
+* [ ] a linting tool/recommendation for a linting tool
 * [ ] assign some people to own any/all of the above
